@@ -3,3 +3,4 @@
 *.woff binary
 *.mp3 binary
 admin/index.html linguist-generated=true
+assets/fonts/*-license.txt -text
